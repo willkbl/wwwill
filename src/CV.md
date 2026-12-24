@@ -79,8 +79,6 @@ _**Activities:**_ Northeastern Shakespeare Society (_President_, Head of Marketi
 
 ## Work Experience
 
-<!-- add dillo and trapology -->
-
 <div style="display: flex; flex-direction: row; justify-content: space-between; margin-bottom: -35px; margin-top: -35px;">
     <div>
         <h4> Game Guide, <span style="font-weight:normal">Trapology, Boston, MA</span> </h4>
@@ -260,14 +258,14 @@ _**Activities:**_ Northeastern Shakespeare Society (_President_, Head of Marketi
 <h4 style="margin-top:-20px; margin-bottom: -15px;">Akupara Games</h4>
 
 - [Rain World](https://store.steampowered.com/app/312520/Rain_World/) - **Marketing Intern**
-- [Airframe Ultra](https://store.steampowered.com/app/2522120/Airframe_Ultra/) [_Unreleased_] - **Marketing Intern**
+- [Airframe Ultra](https://store.steampowered.com/app/2522120/Airframe_Ultra/) - **Marketing Intern**
 - [Dead Pets](https://store.steampowered.com/app/1851720/Dead_Pets_A_Punk_Rock_Slice_of_Life_Sim/) - **Marketing Intern**
-- [Echo Weaver](https://store.steampowered.com/app/2184080/Echo_Weaver/) [_Unreleased_] - **Marketing Intern**
+- [Echo Weaver](https://store.steampowered.com/app/2184080/Echo_Weaver/) - **Marketing Intern**
 - [Future Vibe Check](https://store.steampowered.com/app/3525890/Future_Vibe_Check/) [_Unreleased_] - **Marketing Intern**
 - [GIGASWORD](https://store.steampowered.com/app/1885930/GIGASWORD/) - **Marketing Intern**
 - [The Immortal John Triptych](https://store.steampowered.com/curator/41213029) - **Marketing Intern**
-- [Kumitantei: Old-School Slaughter](https://store.steampowered.com/app/2759280/Kumitantei_OldSchool_Slaughter/) [_Unreleased_] - **Marketing Intern**
-- [Montabi](https://store.steampowered.com/app/3141630/Montabi/) [_Unreleased_] - **Marketing Intern**
+- [Kumitantei: Old-School Slaughter](https://store.steampowered.com/app/2759280/Kumitantei_OldSchool_Slaughter/) - **Marketing Intern**
+- [Montabi](https://store.steampowered.com/app/3141630/Montabi/) - **Marketing Intern**
 
 <h4 style="margin-top:-15px; margin-bottom: -15px;">Other</h4>
 
@@ -280,4 +278,4 @@ _**Activities:**_ Northeastern Shakespeare Society (_President_, Head of Marketi
 ## Other
 
 <h4 style="margin-top:-20px; margin-bottom: 0px">Interests</h4>
-Game Design | Music & Music Technology | Theatre | Creating Writing | Tabletop Gaming
+Game Design | Music & Music Technology | Theatre | Creative Writing | Tabletop Gaming

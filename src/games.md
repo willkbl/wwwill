@@ -16,17 +16,67 @@ If you're interested in my programming abilities, you can find some more of my w
 
 <div style="display: flex; flex-direction: row; justify-content: space-between; margin-bottom: -10px;">
     <div>
+        <h4> Apocalypse Delivery Service </h4> 
+    </div>
+    <div>
+        <h4 style="text-align: right;">December 2026</h4>
+    </div>
+</div>
+<h5>Solo journalling TTRPG</h5>
+
+<div style="display: flex; flex-direction: row; justify-content: space-between; margin-bottom: -10px;">
+    <div>
+        <h4> hl_deteriorate </h4> 
+    </div>
+    <div>
+        <h4 style="text-align: right;">December 2026</h4>
+    </div>
+</div>
+<h5>Half Life art piece</h5>
+
+<div style="display: flex; flex-direction: row; justify-content: space-between; margin-bottom: -10px;">
+    <div>
+        <h4> abcOS </h4> 
+    </div>
+    <div>
+        <h4 style="text-align: right;">April 2026</h4>
+    </div>
+</div>
+<h5>Operating system gone wrong</h5>
+
+<div style="display: flex; flex-direction: row; justify-content: space-between; margin-bottom: -10px;">
+    <div>
+        <h4> IKEA Simulator </h4> 
+    </div>
+    <div>
+        <h4 style="text-align: right;">April 2026</h4>
+    </div>
+</div>
+<h5>Game AI testing ground</h5>
+
+<div style="display: flex; flex-direction: row; justify-content: space-between; margin-bottom: -10px;">
+    <div>
+        <h4> Reptires </h4> 
+    </div>
+    <div>
+        <h4 style="text-align: right;">January - April 2026</h4>
+    </div>
+</div>
+<h5>Single-device co-op reptile racing game</h5>
+
+<div style="display: flex; flex-direction: row; justify-content: space-between; margin-bottom: -10px;">
+    <div>
         <h4> Trace </h4> 
     </div>
     <div>
-        <h4 style="text-align: right;">January 2026 - present</h4>
+        <h4 style="text-align: right;">January 2026 - June 2026</h4>
     </div>
 </div>
 <h5>Level Design Lead</h5>
 
-Since January of this year, I have been working as the Level Design Lead on **Trace**, an upcoming indie project. Trace is a third person narrative adventure game taking place in an open world, made in Unreal Engine 5.
+For 6 months I was the Level Design Lead on **Trace**, an upcoming indie project. Trace is a third person narrative adventure game taking place in an open world, made in Unreal Engine 5.
 
-As we're still in the early stages of development, I don't have much to show right now, but I'll continue to update as I do!
+I was responsible for some of the pre-production elements of level design, such as sculpting the initial terrain, planning out the main player path, and designing a few preliminary puzzles and gameplay systems. I left the project in June due to being busy with other projects.
 
 <div style="display: flex; flex-direction: row; justify-content: space-between; margin-bottom: -10px;">
     <div>
@@ -111,7 +161,7 @@ As we're still in the early stages of development, I don't have much to show rig
 
 I worked on this game in spring of 2025, with my small group of 4 people focusing on Level 1.3 (although the order of levels may have changed since then). Our focus was mostly on both level design and polish. We went in and redesigned most of the level, using an elaborate design process.
 
-My personal work involved many things, including diagnosing system-related bugs and rewriting dialogue. One large project I took on was redesigning the "big puzzle" at the end of 1.3. You can look at my initial sketches and notes *[here](https://docs.google.com/document/d/1byPl5Y_wCCfBGoejPMRfjUI8C1z_R46V7AXWTHmABDM/preview?tab=t.0)*, followed by my in-engine proof of concept presentation *[here](https://docs.google.com/presentation/d/1I9Uiak7NUeZIoq-jcOJe1SSyG8bf0Ut8WfhIm0s1jjY/preview?slide=id.p)*.
+My personal work involved many things, including diagnosing system-related bugs and rewriting dialogue. One large project I took on was redesigning the "big puzzle" at the end of 1.3. You can look at my initial sketches and notes _[here](https://docs.google.com/document/d/1byPl5Y_wCCfBGoejPMRfjUI8C1z_R46V7AXWTHmABDM/preview?tab=t.0)_, followed by my in-engine proof of concept presentation _[here](https://docs.google.com/presentation/d/1I9Uiak7NUeZIoq-jcOJe1SSyG8bf0Ut8WfhIm0s1jjY/preview?slide=id.p)_.
 
 Here is a video walkthrough of one of the sub-levels that we designed for the class, which includes that puzzle.
 
@@ -123,15 +173,15 @@ The biggest struggle with this project was knowledge transfer, as the project's 
 
 #### The Clock Struck Midnight as the Crow Flew
 
-*[The Clock Struck Midnight - Game Design Documentation & Game Manual](https://docs.google.com/document/d/1-q8KfGpya6mnovD_B_P2cesTz-01brjm9GeZBdxeA-A/preview?tab=t.0)*
+_[The Clock Struck Midnight - Game Design Documentation & Game Manual](https://docs.google.com/document/d/1-q8KfGpya6mnovD_B_P2cesTz-01brjm9GeZBdxeA-A/preview?tab=t.0)_
 
 #### Alien Chronicles
 
-*[Alien Chronicles - Deliverables & Rulebook](https://docs.google.com/document/d/1HgC0GIpwHhMKHr1tnK5t9tMpDoxqqvOWIOlGrM2FxM8/preview?tab=t.0)*
+_[Alien Chronicles - Deliverables & Rulebook](https://docs.google.com/document/d/1HgC0GIpwHhMKHr1tnK5t9tMpDoxqqvOWIOlGrM2FxM8/preview?tab=t.0)_
 
 #### The Waiting Game
 
-*[The Waiting Game - Design Doc & Rules](https://docs.google.com/document/d/1MAs7Pyd_6kPC6TNoYvzV5AuBAheA8PQxexUzpsNY-MQ/preview?tab=t.0)*
+_[The Waiting Game - Design Doc & Rules](https://docs.google.com/document/d/1MAs7Pyd_6kPC6TNoYvzV5AuBAheA8PQxexUzpsNY-MQ/preview?tab=t.0)_
 
 #### autodungeon
 
@@ -144,4 +194,4 @@ should converge on a single hero design that is most effective - with current ba
 
 The idea of a text-based RPG with automatic combat is one that I've been kicking around for a while since and will probably try to iterate more on at a later date. This version was a good initial prototype and taught me some design practices for making that specific type of game. I had big plans for this project that I hope I can execute on soon.
 
-*[download autodungeon here](https://github.com/willkbl/autodungeon)*
+_[download autodungeon here](https://github.com/willkbl/autodungeon)_
