@@ -27,7 +27,9 @@ If you're interested in my programming abilities, you can find some more of my w
 <iframe frameborder="0" src="https://itch.io/embed/5625494?dark=true" width="800" height="167"><a href="https://fkawill.itch.io/ads">Apocalypse Delivery Service by fkaWill</a></iframe>
 
 <details style="margin-top: 20px">
-<summary> <u>Info</u> </summary>
+<summary> <u>Info</u>
+
+</summary>
 
 **Apocalypse Delivery Service**, or **ADS**, was my final project for Tales from the Table, a class I took at Northeastern all about designing TTRPGs. It's a solo journalling game heavily inspired by Death Stranding, where you deliver packages across the apocalypse.
 
@@ -164,7 +166,7 @@ I was responsible for some of the pre-production elements of level design, such 
 </div>
 <h5>2D puzzle platformer</h5>
 
-<iframe height="167" frameborder="0" src="https://itch.io/embed/1818866" width="800"><a href="https://whatremainsofme.itch.io/what-remains-of-me">What Remains of Me - Alpha Ver. by Games@Northeastern Studio, AustinSzema</a></iframe>
+<iframe height="167" frameborder="0" src="https://itch.io/embed/1818866?dark=true" width="800"><a href="https://whatremainsofme.itch.io/what-remains-of-me">What Remains of Me - Alpha Ver. by Games@Northeastern Studio, AustinSzema</a></iframe>
 
 **What Remains of Me** is a 2D puzzle platformer that is the product of Northeastern's Game Studio class. Each semester, a group of students get handed this game to work on in a studio environment for the next 4 months. When they're done, they pass it off to the next round of students.
 
