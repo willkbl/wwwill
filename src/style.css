@@ -64,6 +64,12 @@ img, image {
 iframe {
     display: block;
 }
+details {
+    /*max-width: 90%;*/
+    margin-left: auto;
+    margin-right: auto;
+}
 summary {
     font-size: small;
+    /*margin-left: -5%;*/
 }

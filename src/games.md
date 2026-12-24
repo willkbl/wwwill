@@ -43,7 +43,7 @@ If you're interested in my programming abilities, you can find some more of my w
         <h4 style="text-align: right;">December 2026</h4>
     </div>
 </div>
-<h5>Half Life art piece</h5>
+<h5>Half-Life art piece</h5>
 
 <div style="display: flex; flex-direction: row; justify-content: space-between; margin-bottom: -10px;">
     <div>
@@ -53,7 +53,7 @@ If you're interested in my programming abilities, you can find some more of my w
         <h4 style="text-align: right;">April 2026</h4>
     </div>
 </div>
-<h5>Operating system gone wrong</h5>
+<h5>Imaginary 90s operating system</h5>
 
 <div style="display: flex; flex-direction: row; justify-content: space-between; margin-bottom: -10px;">
     <div>
@@ -182,23 +182,55 @@ This class was my first (but not last) brush with a proper Agile/Scrum workflow 
 
 The biggest struggle with this project was knowledge transfer, as the project's team was being completely overhauled every 4 months or so. We made an effort to keep strict documentation and make sure that the people coming onto the project after us would have a strong idea of what our intent was and what they should do next.
 
-#### The Clock Struck Midnight as the Crow Flew
+<div style="display: flex; flex-direction: row; justify-content: space-between; margin-bottom: -10px;">
+    <div>
+        <h4> The Clock Struck Midnight as the Crow Flew </h4> 
+    </div>
+    <div>
+        <h4 style="text-align: right;">Spring 2024</h4>
+    </div>
+</div>
+<h5>Supernatural mystery TTRPG/CYOA game</h5>
 
 _[The Clock Struck Midnight - Game Design Documentation & Game Manual](https://docs.google.com/document/d/1-q8KfGpya6mnovD_B_P2cesTz-01brjm9GeZBdxeA-A/preview?tab=t.0)_
 
-#### Alien Chronicles
+<div style="display: flex; flex-direction: row; justify-content: space-between; margin-bottom: -10px;">
+    <div>
+        <h4> Alien Chronicles </h4> 
+    </div>
+    <div>
+        <h4 style="text-align: right;">Spring 2024</h4>
+    </div>
+</div>
+<h5>Alien invasion TTRPG</h5>
 
 _[Alien Chronicles - Deliverables & Rulebook](https://docs.google.com/document/d/1HgC0GIpwHhMKHr1tnK5t9tMpDoxqqvOWIOlGrM2FxM8/preview?tab=t.0)_
 
-#### The Waiting Game
+<div style="display: flex; flex-direction: row; justify-content: space-between; margin-bottom: -10px;">
+    <div>
+        <h4> The Waiting Game </h4> 
+    </div>
+    <div>
+        <h4 style="text-align: right;">Winter 2023</h4>
+    </div>
+</div>
+<h5>Art museum queueing board game</h5>
 
 _[The Waiting Game - Design Doc & Rules](https://docs.google.com/document/d/1MAs7Pyd_6kPC6TNoYvzV5AuBAheA8PQxexUzpsNY-MQ/preview?tab=t.0)_
 
-#### autodungeon
+<div style="display: flex; flex-direction: row; justify-content: space-between; margin-bottom: -10px;">
+    <div>
+        <h4> autodungeon </h4> 
+    </div>
+    <div>
+        <h4 style="text-align: right;">Spring 2023</h4>
+    </div>
+</div>
+<h5>Text-based genetic algorithm roguelike</h5>
 
-Inspired by autobattler RPGs like Loop Hero, this is a game I wrote for a computer science class in my senior year of high school. In autodungeon, you create a character and they automatically progress through a randomly generated dungeon full of enemies. It takes place entirely in the terminal and is written in pure python.
+Inspired by autobattler RPGs like Loop Hero, this is a game I wrote for a computer science class in my senior year of high school. In **autodungeon**, you create a character and they automatically progress through a randomly generated dungeon full of enemies. It takes place entirely in the terminal and is written in pure python.
 
-The git repo also contains a genetic algorithm version of the game. This program is a rudimentary genetic algorithm (GNA) that optimizes the skill tree of the hero based on how far they can traverse through the (randomly generated) dungeon.
+The Git repo also contains a genetic algorithm version of the game. This program is a rudimentary genetic algorithm (GNA) that optimizes the skill tree of the hero based on how far they can traverse through the (randomly generated) dungeon.
 
 Each generation contains a certain number of heroes, and only the top heroes (the ones that make it the furthest) are able to reproduce and randomly seed the next generation. After several generations, the GNA
 should converge on a single hero design that is most effective - with current balancing, that generally lands around a 40-0-20 point distribution among the three stats.
