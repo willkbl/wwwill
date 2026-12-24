@@ -64,3 +64,6 @@ img, image {
 iframe {
     display: block;
 }
+summary {
+    font-size: small;
+}

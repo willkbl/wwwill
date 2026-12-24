@@ -24,6 +24,15 @@ If you're interested in my programming abilities, you can find some more of my w
 </div>
 <h5>Solo journalling TTRPG</h5>
 
+<iframe frameborder="0" src="https://itch.io/embed/5625494?dark=true" width="800" height="167"><a href="https://fkawill.itch.io/ads">Apocalypse Delivery Service by fkaWill</a></iframe>
+
+<details style="margin-top: 20px">
+<summary> <u>Info</u> </summary>
+
+**Apocalypse Delivery Service**, or **ADS**, was my final project for Tales from the Table, a class I took at Northeastern all about designing TTRPGs. It's a solo journalling game heavily inspired by Death Stranding, where you deliver packages across the apocalypse.
+
+</details>
+
 <div style="display: flex; flex-direction: row; justify-content: space-between; margin-bottom: -10px;">
     <div>
         <h4> hl_deteriorate </h4> 
